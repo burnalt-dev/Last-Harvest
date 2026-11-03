@@ -52,6 +52,7 @@ Run this on any part drop, compositor change, dungeon draw, or “it’s broken 
 - [ ] Parry / dodge: screen-wide stylish text. Enemy procs look bad for the player.
 - [x] Ranged: crosshair + click-to-tile (touch OK). **Aim only fires if a live vis enemy is on that square** (2026-09-05). Laser is visible, not a teleport hit.
 - [x] **Shoot no-Aim** hits closest vis foe (same ¼ tiebreak). Does **not** open “Lance: pick a tile”. Empty field → `No target.` (2026-09-06).
+- [ ] **Sonic Shot** tile: Nest `nest-sonic-before|after|hit` lists every occupant; Pin still one body. GasketDev stamps PASS.
 - [ ] Scythe 3-tile can hurt Gasket if they share a square in the arc.
 - [ ] Companion is ¼ tile; mech may span/overlap.
 - [ ] Iso d-pad present on dungeon; camera is close (crate fills the tile).
@@ -111,3 +112,6 @@ Dead title plates: **never SSR the clickable plates** (Grok shows HTML before hy
 | Boot waits on web fonts | Google Fonts in `__root__` | System stack only |
 | Blank preview / “isn’t loading anything” | `ssr: false` streamed an empty body; Grok shows that HTML | SSR the title. Art still loads in background. Do not gate first paint on JS. |
 | Long title / 143 Vite scripts | LastHarvest static-imported sim/render/compose + 10 part PNGs | `import("./play")` after Board; `pilot.ts`; BOOT = gasket only (S21) |
+| Shoot required tile-pick when vis foes existed | Shoot opened Aim | sticky else closest; S62 |
+| Lancer Shoot pack-wipe / Charge on lancer | Tile splash / starter Charge | Pin one body; `sg014` tile on ranged only; S64 |
+| Nest Reset wipes Barkback/Hound/Sapjaw gold | clone-on-apply replaced last; remount baked catalog | In-place stamp like Bay GOLD_SIT.hold; dump/line read last; S66 |

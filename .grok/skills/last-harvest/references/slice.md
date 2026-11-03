@@ -9,7 +9,7 @@ Title (**pick kit → Board**) → **one** Veldt-9 floor → stairs/withdraw **d
 - Bloom-ore `r004` + splinter `r001` (items rolls → **inventory** stacks)
 - Crate idle, **must pick a kit** (no empty-hand deploy)
 - Gasket ¼-tile, mount socket on body rear; **Charge always mounts first**; on back: no melee, ranged + skills OK
-- Nanobot + Charge (cap 6)
+- Nanobot + Charge (melee) / Sonic Shot (ranged starters). Charge cap 6
 - HUD: HP plate, energy pie, Gasket bar, **radar slate** (Manhattan)
 - Audio **mute** until sound test
 
@@ -24,7 +24,7 @@ Hangar, Halle, quarters, Ossuary, Brine-Khar, 3 floors, VN, walk cycles, hover/R
 3. Stairs / Eject → **drop-bay**, Rend one-liner, bag kept. No biome pick.  
 4. Death → wipe bag, drop-bay.  
 5. RHS: Gasket / Pack / Map. Radar HUD.  
-6. Bottom plates: Nanobot, Charge, **one** kit attack, **Return**.  
+6. Bottom plates: equipped Programs (Nanobot + Charge or Sonic Shot), **one** kit attack, **Return**.  
 7. Return confirm: “Withdraw takes five turns and can be interrupted.” 5-turn spool; **any damaging hit** on the crate cancels. Launch → drop-bay.  
 7. Lance: cursor **morphs to crosshair**, tap tile, click cue (mute stub). No clock.  
 8. Gasket on `gasket_mount`. Mounted: weak rear bolt. No XP.

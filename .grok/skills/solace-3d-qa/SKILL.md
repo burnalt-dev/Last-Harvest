@@ -29,7 +29,7 @@ Needs preview on `:8080`.
 | **Q2** | `[data-qa=title-bay3d]` exists and is clickable |
 | **Q3** | After click, a `canvas` (WebGL) is in the bay |
 | **Q4** | `kit.ts` armature sockets (`hips` `chest` `gasket_mount` `weapon_mount_`) |
-| **Q6** | `gasket.ts` cute default (`buildGasket`, named `eye`). Not modular, no `p###` |
+| **Q6** | `gasket.ts` cute default (`buildGasket`, named `eye`). Not modular, no `p###`. Drop scale = `GASKET_SIT` (0.28), never Nest yardstick |
 | **Q7** | `GOLD_SIT` chest **0.38×0.22×0.18**, thigh **0.19** / shin **0.14** / stance **0.12**, **scale 1.1** (1-tile plant, upper overlap OK), oval hourglass `ribs` |
 | **Q8** | No `makeScythe` / visor mats in `kit.ts` — dressed labor is not the base |
 | **Q10** | Parts dock `none` **first**; crude `bucket`/`can`/`cell`/`piston`/`crane`/`scythe`/`saw`/`cannon`/`shield`; `rLimb` brass; `GOLD_GREY` all 0 (`handR`/`handL`, not a single `weapon`) |

@@ -11,26 +11,25 @@ description: >
 
 # Last Harvest — Skillgrams
 
-**Open `last-harvest` then `last-harvest-makers` first.** Dev word: **skillgram** / **`sg###`**. Player UI: **Programs**.
+**Open `last-harvest` through Stop, then makers Locks (not bay-sit), then this file.** Dev word: **skillgram** / **`sg###`**. Player UI: **Programs**.
 
 **Hybrid:** Programs are data + 2D HUD plates. Back slot grants a skillgram; the crate mesh is 3D Bay (`solace-rig`). Do not paint Programs onto a PNG backpack.
 
 Do not call these “skills” in maker docs (that is this folder). Do not call them “programs” in code (that is TypeScript).
 
-## Open first
+## Open this turn
 
-0. **`last-harvest`**  
-1. this file  
-2. [references/catalog.md](references/catalog.md)  
-3. `src/game/skillgrams.ts` — ids `sg###` (**never** inline a new sg only inside `LastHarvest.tsx`)  
-4. `src/game/sim.ts` — resolve on a turn  
-5. HUD plates — player **names** only (Nanobot, Charge). Group label if any: **Programs**
+0. `last-harvest` through **Stop**
+1. makers **Locks**
+2. this file
+3. [references/catalog.md](references/catalog.md) only when **adding** a new `sg###`
+4. `src/game/skillgrams.ts` + `sim.ts` if the feed `Files:` names them
 
 Back slot **grants** a skillgram; mesh still none (`solace-mech-look`). This skill owns what the sg **does**.
 
 ## Slice 1
 
-Only `sg001` Nanobot and `sg002` Charge. Charge **caps at 6 tiles** (S12). Charge **always mounts Gasket first**. Costs in `skillgrams.ts`. Two HUD plates. No weaves, no level-up pick.
+Live: `sg001` Nanobot (any stance), `sg002` Charge (melee `twohand`/`sawboard` only), `sg014` Sonic Shot (ranged `lancer`/`lancers`/`sawlance`, tile-class). Charge **caps at 6 tiles** (S12). Charge **always mounts Gasket first**. Sonic: energy 8, 5-turn CD, occupied full tile, stun survivors 1. Lancer Shoot is **not** a skillgram — it stays Pin. Costs in `skillgrams.ts`. HUD shows equipped names. No weaves, no level-up pick.
 
 ## Contract
 
@@ -47,7 +46,7 @@ Equip **two** skillgrams. Sources: (1) level-up pick (2) found `sg###` (3) **bac
 | weave | modifies the **next** weapon attack |
 | stance | optional `Stance[]`. Omit = any. Live stances: **Sawboard**, **Sawlance**, **Two-handed**, **Lancer**, **Lancers** |
 
-Slice 1 Nanobot + Charge are **any stance**. Later weaves (Harvest line, Lance cycle) tag `stance`. Use `skillgramOk(sg, stanceOf(loadout))`.
+Slice 1 Nanobot is **any stance**. Charge tags melee. Sonic tags ranged. Later weaves (Harvest line, Lance cycle) tag `stance`. Use `skillgramOk(sg, stanceOf(loadout))`. `starterSkillgrams(stance)` stamps the pair.
 
 ## Stances (Ivan 2026-09-05)
 
@@ -73,4 +72,4 @@ Do not invent Gunblade / hybrid / assault.
 
 ## Fail
 
-New sg only in `LastHarvest.tsx`. Using `s###` or `PROGRAMS`. Calling a skillgram a maker skill. Player-facing HUD saying “Skillgram”.
+New sg only in `LastHarvest.tsx`. Using `s###` or `PROGRAMS`. Calling a skillgram a maker skill. Player-facing HUD saying “Skillgram”. Shipping Charge on lancer starters or Sonic on twohand.

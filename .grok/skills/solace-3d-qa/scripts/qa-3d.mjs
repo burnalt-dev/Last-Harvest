@@ -116,7 +116,7 @@ if (!bay.includes("HoldSliders")) fail("Q10 no per-weapon hold sliders");
 const drop = readFileSync(`${ROOT}/src/game/solace3d/Drop3D.tsx`, "utf8");
 if (!drop.includes("setBonesVisible(wanzer.root, false)")) fail("Q10 play still shows gold bones");
 if (drop.includes("GASKET_SIT_YARD")) fail("Q11 play/drop must not auto-promote Nest yardstick");
-if (!drop.includes("gasket.scale.setScalar(0.36)")) fail("Q6 drop Gasket scale lock drifted");
+if (!drop.includes("gasket.scale.setScalar(GASKET_SIT.scale)")) fail("Q6 drop Gasket scale lock drifted — play stays on GASKET_SIT (0.28), not yardstick / not a raw 0.36");
 if (iso3d.includes("return { x: tx, z: ty }")) fail("Q12 S58 isoCell is axis-aligned (crab/double-iso)");
 if (!iso3d.includes("(tx - ty)")) fail("Q12 S58 isoCell missing diamond pack");
 if (!iso3d.includes("export const ISO_YAW")) fail("Q12 S58 no ISO_YAW");

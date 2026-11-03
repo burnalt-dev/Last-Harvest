@@ -17,7 +17,10 @@
 | S58 | Bay walk/face not FM3 (crab / faces between diamonds) | last-harvest-3d | Diamond `isoCell` `(tx-ty, tx+ty)*0.5`; `ISO_YAW` ±45° so visor faces the neighbor; cam 3/4 from +Z not a second 45° XZ | Axis `{x:tx,z:ty}` + 3/4 sprites; yaw 0/90/180/270 on diamond grid | `qa:3d` Q12 |
 | S59 | Hanger tiles messy / don’t line up | last-harvest-3d | Occupancy **XZ diamonds** sharing `isoCell` vertices; 2:1 iso **texture** | `THREE.Sprite` deck (billboards can’t tessellate) | `qa:3d` Q11 |
 | S61 | Title/bay slow: every biome, foe PNGs, 1.4s tile gate | last-harvest-shell / 3d | Lanes: title empty; Bay `iso3d`+parts only; Drop streams **one** biome | `preloadBiomeOrGo` on Board; Bay import `sprites`/`foe3d`; all-biome boot | `qa-slice1` no enemy PNG / other biome; `qa-3d` Q11 bay no forest/foe |
+| S63 | Live tree ships unused enemy/concept PNGs | last-harvest-shell | `public/game` = tiles, props, Concepts roster | `public/art`, root `public/lookdev`, `public/game/enemies` | `qa-slice1` existsSync those paths |
 | S62 | No-Aim Shoot dead-ends on “Lance: pick a tile” | last-harvest-combat | Shoot = sticky else closest vis; Aim = lock only | Shoot sets `aiming` or requires tile-pick when vis foes exist | `qa-slice1` shootCannon no `d.aiming=true`; drop-log not `aiming ? pick a tile` |
+| S64 | Lancer Shoot pack-wipes / Sonic replaces melee Charge | last-harvest-combat | Shoot = Pin one body; Sonic = tile `sg014` ranged only | Shoot `tile`; Charge gone on twohand | `qa-slice1` `LANCER_PROJECTILE = "pin"`; twohand `drop-sg-1` Charge; nest-sonic plates |
+| S66 | Nest Reset/Step wipes keeper gold dumps | last-harvest-combat | In-place last* stamp (Bay hold); dump/line read last; remount plants last | clone-on-apply; catalog bake on Reset | `qa-slice1` `stampBarkbackGold` + `lastBarkbackGold.scale` |
 
 ## Never regress (makers lock — not paid-for yet)
 

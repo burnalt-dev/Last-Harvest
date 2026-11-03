@@ -1,13 +1,15 @@
 # Sister skills — Last Harvest
 
-Open **`last-harvest` first**, then **`last-harvest-makers`** (`LAST HARVEST MAKER SKILLS — FOLLOW BEFORE ANY CHANGE`), then exactly one of these. Do not invent a third skill for a job that already has an owner. If you add a skill, register it here and in `SKILL.md`. Dummies exist so the name is reserved.
+Open **`last-harvest` through Stop**, then **makers Locks** (not `bay-sit.md`), then exactly one owner. **Do not open this map** on a headed feed — the `Owner:` header names the sister. Open this file only if Owner is missing.
+
+Do not invent a third skill for a job that already has an owner. If you add a skill, register it here and in `SKILL.md`. Dummies exist so the name is reserved.
 
 ## This folder
 
 | File | Stores |
 |------|--------|
 | `SKILL.md` | Always-first, frozen ids, screens, draw, boot backup |
-| `../last-harvest-makers/SKILL.md` | **FOLLOW BEFORE ANY CHANGE** |
+| `../last-harvest-makers/SKILL.md` | **Locks.** Bay sit = `../last-harvest-makers/references/bay-sit.md` |
 | `canon.md` | **Pointer** at Notion Canon Hub — not a second bible |
 | `build-slice-1.md` | **Rebuild recipe. Open this instead of patching.** |
 | `slice.md` | What the slice contains |
@@ -21,7 +23,7 @@ Open **`last-harvest` first**, then **`last-harvest-makers`** (`LAST HARVEST MAK
 | `skills.md` | This map |
 | `affixes.md` | **Pointer** at Notion Affixes & paint |
 
-Copy the whole `last-harvest*` **and** `solace-*` folders to `/root/.grok/server-skills/` after editing.
+Copy `last-harvest*` + `solace-*` to `/root/.grok/server-skills/` **only when a SKILL.md changed**.
 
 ## Hybrid (all sisters)
 

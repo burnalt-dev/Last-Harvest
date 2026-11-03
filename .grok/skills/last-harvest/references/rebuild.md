@@ -1,6 +1,6 @@
 # Rebuild / backups
 
-Use when `src/game` is gone, preview is blank, or Ivan says the build needs to come back.
+Use when `src/game` is gone, preview is blank, or Ivan says `pass: restore`. Do **not** open this file on a headed game feed.
 
 ## Live tree
 
@@ -19,23 +19,26 @@ src/routes/__root.tsx
 src/router.tsx
 src/styles.css             plates + iso-pad
 startup.sh
-public/game/mech/{blade,cannon,scythe}.png
-public/game/companion/gasket.png
-public/game/enemies/…
-public/game/tiles/{forest,ruins,mines}.png
-public/game/portraits/{captain,liaison}.jpg
-public/game/parts/         real B3 when it exists
+public/game/tiles/forest.png          Veldt only (slice 1)
+public/game/props/                    pr001–pr003, sh001
+public/game/lookdev/                  Concepts roster (lazy)
+public/game/parts/                    leftover B3 isolate if present
+# NOT live (S63): public/art, root public/lookdev, public/game/enemies, companion/gasket.png
 ```
 
 Do not recreate `vite.config.ts`. Keep PreviewHostBridge, grok PWA, no auth unless asked.
 
 ## Restore order
 
+**Wipe** (missing `LastHarvest.tsx`):
+
 1. If a **hot** file is empty/missing: copy from `/workspace/backups/last-harvest/hot/latest/` (map `game/` → `src/game/`, `parts/` → `public/game/parts/`).
-2. If `/workspace/backups/last-harvest/` has a **full** snapshot newer than the wipe, copy it back (`src/game`, `public/game`, routes, CSS, startup).
-3. Else rebuild from this skill’s sister Solace skills + Notion Hub locks. BUILD_FEED paste this session wins on design.
-4. Write `startup.sh`, `npm run dev` on `:8080`.
+2. If `/workspace/backups/last-harvest/` has a **full** snapshot newer than the wipe, copy it back (`src/game`, `public/game`, routes, CSS). Do **not** copy a stamped `startup.sh` over the live one.
+3. Else restore from GitHub [`burnalt-dev/Last-Harvest`](https://github.com/burnalt-dev/Last-Harvest) (`src/game`, `public/game`). `npm run lh:restore-gh`.
+4. Write `startup.sh`, `npm run dev` on `:8080`. `startup.sh` auto-clones GitHub if `LastHarvest.tsx` is missing.
 5. When boot succeeds, full snapshot again. `npm run vault:hot` as well.
+
+**Headed feed → never overlay GitHub.** GitHub is wipe-recovery, not boot. Live `LastHarvest.tsx` ⇒ `restore-github.sh` **skips (exit 0)** unless `LH_FORCE_GH=1`. Clone is time-boxed 60s.
 
 ## Hot vault (after editing a hot file)
 

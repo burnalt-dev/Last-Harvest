@@ -40,7 +40,7 @@ Lance: **Aim** is the slim attack plate. **Shoot!** gun-shaped plate sits **abov
 
 Audio: **mute** until Ivan asks for sound test (10B). Keep `audio.ts` try/catch so unmute is one flag.
 
-Art biome: also `props/pr003`. No enemy PNGs. No gasket.png on boot.
+Art biome: also `props/pr003`. No enemy PNGs. No gasket.png on boot. Live `public/` must not contain `public/art`, root `public/lookdev`, or `public/game/enemies`.
 
 ## First paint (frozen)
 

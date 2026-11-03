@@ -9,7 +9,7 @@ description: >
 
 # Last Harvest — Combat
 
-**Open `last-harvest` then `last-harvest-makers` first**, then this file. Owns **how a hit resolves** and **derive()**. Floors stay `last-harvest-dungeon` (**2D**). Buttons that spend energy stay `last-harvest-skillgrams`. Crate **art** is 3D Bay / `solace-rig` — this skill does not draw meshes.
+**Open `last-harvest` through Stop, then makers Locks (not bay-sit), then this file.** Owns **how a hit resolves** and **derive()**. Floors stay `last-harvest-dungeon` (**2D**). Buttons that spend energy stay `last-harvest-skillgrams`. Crate **art** is 3D Bay / `solace-rig` — this skill does not draw meshes.
 
 **Hybrid:** combat is numbers + DOM banners on the drop. Bay has no combat. Enemies are 3D meshes (`foe3d`).
 
@@ -94,12 +94,14 @@ Simple: **Damage + Defense**. Elites (later) may have parry/dodge chances. Slice
 - Lance + slab is **Lancer**, not a sixth stance.
 - Dual volley: **four** alternating half-power pellets (`melee * 0.5`). Per-pellet acc. Damage `max(0, round(raw - def))` — **no 10% floor, no min-1**. Good vs low Defense, zeros vs high. Lasers stagger L/R.
 - Empty-hand deploy is forbidden (S17).
-- Charge (`sg002`) mounts Gasket then crash-strike, cap 6. Nanobot (`sg001`) works.
+- Charge (`sg002`) mounts Gasket then crash-strike, cap 6. **Melee starters only** (`twohand` / `sawboard`). Nanobot (`sg001`) any stance. **Sonic Shot** (`sg014`) is the ranged starter Program (`lancer` / `lancers` / `sawlance`): tile-class, energy 8, 5-turn CD, stun survivors 1. Lancer **Shoot stays Pin**.
 - Gasket **mounted: no melee**. Ranged + skillgrams OK.
 - Player parry/dodge/shield apply. Enemy: damage+def only.
 - Adjacent foes **swing** after the player turn. A landed hit **breaks withdraw**.
 
 Ranged: **Aim = full tile**. **Shoot = Pin** one occupant (`pin`). Each Stripekin has **own HP**; pack bar is **sum of living bodies**. Never a shared pool one Pin can empty. Sticky on Aimed tile, else closest occupant. Empty tile → `No target.` No-Aim = closest global, still one body. Nest plates (one tab, no console): `data-qa="nest-pin-before"` / `"nest-pin-after"` / `"nest-pin-hit"` (`dmg=<n> id=<id>`). Log `Hit N` = damage to that one body. Melee Sweep still multi-hits. Nest Aim/Shoot on Lancer (Fight not required). Gasket does not fire.
+
+**Sonic Shot** (`sg014`, `projectileClass: "tile"`): skillgram press → full-tile picker (not Aim chrome). Occupied tile only; empty = no-op, energy unspent. Hits **every occupant** on that diamond’s ¼s. Survivors stagger 1 turn. Nest plates: `data-qa="nest-sonic-before"` / `"nest-sonic-after"` / `"nest-sonic-hit"` (`dmg=<n> tile=<x>,<y> ids=<csv>`). Second Sonic blocked until 5 turns. Do not use Pin “1 dead / 2 alive” language for Sonic — enumerate ids.
 
 Aim pick: **only a live enemy on that square, and vis**. Empty / fog / dead = `No target.` / `Not on scope.` Stay in Aim. Do not spend the lance, do not tick the round. No “Lance into dirt.”
 
@@ -125,3 +127,6 @@ Aim pick: **only a live enemy on that square, and vis**. Empty / fog / dead = `N
 - Slice 1 `d.xp +=` (S20). No XP this slice.
 - Aim spending the lance on empty/fog tiles (S60). Live vis enemy on that square only.
 - Shoot with vis foes existing requiring tile-pick / Aim first (no-Aim Shoot must closest).
+- Lancer Shoot becoming Tile / pack wipe (`LANCER_PROJECTILE` stays `"pin"`).
+- Sonic Shot replacing Charge on `twohand` / `sawboard`, or replacing Nanobot.
+- Sonic as a gun tip / shotgun / flame invent.
