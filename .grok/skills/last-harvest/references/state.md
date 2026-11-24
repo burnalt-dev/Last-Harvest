@@ -40,10 +40,6 @@
 
 **Sapjaw look (2026-09-07):** Title `v0.0056`. Scrap wood+metal crossbow + quiver. Spit launcher retired. Bolt/resin VFX. Plate `nest-sapjaw-look` `crossbow=on spit=off`. Legacy `for_spitter` under the hood.
 
-**Workflow (2026-09-06):** Headed feeds only. Screenshot ≠ rebuild. PATCH CARD after every feed (**C2:** named pack finishes → one combined fence for every Title in that pack; feed must say pack / 1 of N. **C3:** first line `Patch version 0.00xxx` live Title; one fenced box, card + notes combined; FEEDS: N + each TOPIC when rolled up. **C4:** Title sequence never skips; PARTIAL/parked still get a card that turn; do not rewind or reuse). `bible: no` = no Hub; code + plates + state.md one-liner. Durable store = GitHub `Last-Harvest`. **Headed feed never overlays GitHub** (live + hot win; `lh:restore-gh` skips exit 0 unless `LH_FORCE_GH=1`). Open: last-harvest through Stop → makers Locks → one sister. Bay sit parked (open only for Bay/kit/gasket mesh Owners). Short feed + `Files:`. GitHub write is its own feed. Grok never stamps PASS. **Version:** live Title +0.0001 on headed game paste; ignore version numbers printed in feeds. Ops/docs/workflow do not bump.
-
-**Base (2026-09-06):** Live `src/game` + `public/game` overlaid from GitHub HEAD. Pin `.grok/last-harvest-base.json`. Programs: `sg001` Nanobot (any) · `sg002` Charge (melee `twohand`/`sawboard`) · `sg014` Sonic Shot (tile, ranged `lancer`/`lancers`/`sawlance`, energy 8, CD 5). Lancer Shoot stays Pin. GasketDev stamps PASS on plate.
-
 **Bay parts (crude):** armor default `none`. Weapon default **scythe** — one `p018` on **both** hand slots (UI + engine). Cycle onto `bucket` / `can`/`cell` / `piston` / `crane` / `saw`/`cannon`/`shield`. Dual cannons need body `cell` (`p020`). Plates parent to sockets, armature stays. Empty hands do not ship.
 
 **Stances (skillgrams):** Sawboard (`p008`+`p007`, bump) · Sawlance (`p008`+`p010`, bump + Aim) · Two-handed (`p018`, Attack 3-wide) · Lancer (one `p010`; slab does not change it) · Lancers (both `p010`; play stamps invisible `p020`). Two lances without the pack are not a play loadout. Bay may show Lancers with no cell mesh. Title plates use those names. `stanceOf` / `kitOf`. Drop plants that loadout (no `kit.ts` import on title — S21).
@@ -69,3 +65,5 @@ Grey arms locked to **crane**. Title Concepts = current pass only; ABC lineup ar
 **Gasket mesh:** charcoal pocket-industrial (concept `gasket-concept.png`). Peg-rollers, one cyan optic. No walking legs, no cream toy.
 
 **Idle holds (Ivan 2026-09-05):** farmer-cut scythe (two fists on the snath, pole across the hips) · hanging saw + door slab · forearm lance presented. Sheets in `solace-parts3d/assets/stances/` (saw/lance). Scythe gold overrides the staff-carry sheet.
+
+**Pushed to GitHub (2026-11-24):** Current skills and slice 1 tree match burnalt-dev/Last-Harvest HEAD (commit 42c05c1). No local source diffs.
