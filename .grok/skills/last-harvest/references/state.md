@@ -66,4 +66,4 @@ Grey arms locked to **crane**. Title Concepts = current pass only; ABC lineup ar
 
 **Idle holds (Ivan 2026-09-05):** farmer-cut scythe (two fists on the snath, pole across the hips) · hanging saw + door slab · forearm lance presented. Sheets in `solace-parts3d/assets/stances/` (saw/lance). Scythe gold overrides the staff-carry sheet.
 
-**Pushed to GitHub (2026-11-24):** Current skills and slice 1 tree match burnalt-dev/Last-Harvest HEAD (commit 42c05c1). No local source diffs.
+**Pushed to GitHub (2026-11-28):** Current skills and slice 1 tree match burnalt-dev/Last-Harvest HEAD. No local source diffs.
