@@ -2,6 +2,8 @@
 
 Playable Grok Build tree. Chat is not a backup.
 
+**Last pushed stamp:** 2026-11-29 — skills + slice 1 tree match HEAD. No source diffs.
+
 ## Do commit
 - `src/game/`, `public/game/` (tiles, props, Concepts/`lookdev` roster)
 - `src/routes/`, router, styles, `package.json`, skill **text** (`.md` + scripts under `.grok`)
