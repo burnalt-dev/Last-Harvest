@@ -1,0 +1,5 @@
+Current Last Harvest game version pushed to GitHub on 2026-12-15.
+Latest main commit before this: ad9f44cc5350691380ef412632d8b3f6b442e5b8 (2026-12-14).
+Game source is at src/game/ (LastHarvest.tsx, sim.ts, play.ts, etc.).
+Title version from state: around v0.005x series as of last notes.
+Durable store confirmed.
